@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dr. Amol Kathar - Physiotherapist Website
 
 A modern, responsive website for Dr. Amol Kathar, a professional physiotherapist. Built with React.js and featuring a beautiful, user-friendly interface.
@@ -180,3 +181,6 @@ This project is open source and available under the MIT License.
 ---
 
 **Built with ❤️ for better healthcare accessibility**
+=======
+# Dr-Amol
+>>>>>>> 314132d3d2a45df0b794a805f0fe2fe71870d54d
